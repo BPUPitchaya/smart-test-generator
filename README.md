@@ -1,5 +1,7 @@
 # smart-test-generator
 
+[![CI](https://github.com/BPUPitchaya/smart-test-generator/actions/workflows/ci.yml/badge.svg)](https://github.com/BPUPitchaya/smart-test-generator/actions/workflows/ci.yml)
+
 A CLI that scans a web page, describes what each interactive element does in plain English, and turns a recorded click-through flow into a Playwright test annotated with those descriptions — plus TODO assertion scaffolding where it matters.
 
 ## The actual point of this
