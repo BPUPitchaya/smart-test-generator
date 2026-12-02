@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.raw.ts
+.DS_Store
+.omc/
